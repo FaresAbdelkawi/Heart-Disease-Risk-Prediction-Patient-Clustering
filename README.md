@@ -76,15 +76,3 @@ To squeeze out the final percentage points of performance and capture non-linear
 
 
 
----
-
-## 🚀 How to Run
-
-1.  **Environment Setup:**
-    ```bash
-    pip install -r requirements.txt
-    ```
-2.  **Run the Pipeline:**
-    Execute the Jupyter Notebook `Heart Disease Risk Prediction & Patient Clustering.ipynb`. This will trigger the cleaning -> training -> visualization flow.
-
----
