@@ -27,8 +27,6 @@ Most tutorials skip this, but this is where the model is made or broken.
 4.  **Imbalance Handling:**
     * The dataset was balanced using **SMOTE** (Synthetic Minority Over-sampling Technique) to ensure our model doesn't just guess "Healthy" 90% of the time.
 
-![Correlation Heatmap](path/to/your/correlation_heatmap.png)
-*(Above: Correlation heatmap showing relationships between cardiovascular features)*
 
 ---
 
@@ -40,7 +38,6 @@ We dug into the 70k records to find the "smoking guns" of heart disease.
 * **The Pressure Cooker:** High diastolic pressure (`ap_lo`) proved to be a stronger silent killer than expected compared to systolic spikes.
 * **Cholesterol & Glucose:** While dangerous, they are less predictive in isolation than when combined with physical inactivity.
 
-![Blood Pressure Distribution](path/to/your/bp_distribution_plot.png)
 
 ---
 
@@ -66,7 +63,6 @@ Predicting *who* is sick is step one. Knowing *how* they are sick is step two. W
 2.  **DBSCAN:** Used to identify **Anomalies**. These are patients who don't fit standard profiles (e.g., young, fit, but extremely high risk) who require specialized genetic testing.
 3.  **t-SNE Visualization:** We reduced the 12-dimensional clinical space into 2D to visualize how these clusters separate medically.
 
-![t-SNE Cluster Plot](path/to/your/tsne_plot.png)
 
 ---
 
@@ -78,7 +74,7 @@ To squeeze out the final percentage points of performance and capture non-linear
 * **Regularization:** Heavy use of **Dropout (0.3)** and **Batch Normalization**. This prevents the "memory" of the network from memorizing specific patients, forcing it to learn general physiological rules.
 * **Autoencoders:** We utilized an autoencoder (12->8->4->8->12) for unsupervised feature extraction, compressing patient data into a "latent space" before feeding it into the classifier.
 
-![Neural Network Architecture](path/to/your/dnn_diagram.png)
+
 
 ---
 
